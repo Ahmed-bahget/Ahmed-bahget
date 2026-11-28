@@ -2,6 +2,16 @@
 
 **Software Engineer** based in Egypt. I build full-stack web apps end to end with React, Next.js, TypeScript, Node.js and NestJS: UI, REST APIs, authentication and databases.
 
+## Professional experience
+
+**Software Engineer (Backend), Multi-Tenant POS Platform, remote, Feb 2026 to present**
+- Built a modular monolith POS backend, first for a single merchant, then re-architected the data layer and authorization guards for multi-tenant use with strict tenant isolation.
+- Modeled the PostgreSQL schema with Prisma: products, categories, barcode indexing, ledger-based stock adjustments, multi-cart sessions and transactional invoicing.
+- JWT authentication with tenant-scoped role-based access control, REST API documented with Swagger.
+- Load-tested checkout and cart flows with Grafana k6 and cut endpoint latency from 1,179 ms to under 15 ms.
+
+Client code is private, so the public repos below are my personal projects.
+
 ## Featured projects (full-stack first)
 
 | Project | What it is | Stack | Links |
@@ -14,10 +24,10 @@
 
 ## Tech
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, Redux
-**Backend:** Node.js, Express, NestJS, REST APIs, JWT
-**Data:** MongoDB, PostgreSQL, Prisma, SQL Server
-**Tools:** Git, GitHub Actions, Docker, Vite
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux
+- **Backend:** Node.js, Express, NestJS, REST APIs, JWT, RBAC, Swagger
+- **Data:** PostgreSQL, MySQL, MongoDB, Prisma, Mongoose
+- **Tools:** Git, GitHub Actions, Docker, Grafana k6
 
 ## Contact
 
